@@ -37,9 +37,9 @@ Windows 10 et 11
 </td>
 <td width="50%" align="center" valign="top">
 <h3>🐧 Linux (bêta)</h3>
-<a href="https://github.com/AKR-Corp/Arklun/releases/download/v1.1.0/Arklun.1.1.0.Linux.x86_64.AppImage"><b>AppImage</b></a> ·
-<a href="https://github.com/AKR-Corp/Arklun/releases/download/v1.1.0/Arklun.1.1.0.Linux.x86_64.deb"><b>deb</b></a> ·
-<a href="https://github.com/AKR-Corp/Arklun/releases/download/v1.1.0/Arklun.1.1.0.Linux.x86_64.rpm"><b>rpm</b></a>
+<a href="https://dl.akra13.fr/ArklunLinuxAppImage"><b>AppImage</b></a> ·
+<a href="https://dl.akra13.fr/ArklunLinuxDeb"><b>deb</b></a> ·
+<a href="https://dl.akra13.fr/ArklunLinuxRpm"><b>rpm</b></a>
 <br><br>
 x86_64, ou <a href="#-installer-sous-linux">en une commande</a>
 </td>
@@ -85,7 +85,7 @@ Un jeu ou un émulateur installé plus tard apparaît tout seul. Arklun ne fourn
 Cette commande choisit le format adapté à votre distribution et vérifie l'empreinte du fichier avant de l'installer :
 
 ```bash
-curl -fsSL https://github.com/AKR-Corp/Arklun/releases/latest/download/install.sh | bash
+curl -fsSL https://dl.akra13.fr/ArklunLinux | bash
 ```
 
 | Distribution | Format installé | Démarrage vérifié sur |
@@ -100,13 +100,13 @@ curl -fsSL https://github.com/AKR-Corp/Arklun/releases/latest/download/install.s
 
 ```bash
 # Ubuntu, Debian
-sudo apt install ./Arklun.1.1.0.Linux.x86_64.deb
+sudo apt install ./Arklun.deb
 
 # Fedora
-sudo dnf install ./Arklun.1.1.0.Linux.x86_64.rpm
+sudo dnf install ./Arklun.rpm
 
 # AppImage
-chmod +x Arklun.1.1.0.Linux.x86_64.AppImage && ./Arklun.1.1.0.Linux.x86_64.AppImage
+chmod +x Arklun.AppImage && ./Arklun.AppImage
 ```
 
 </details>
