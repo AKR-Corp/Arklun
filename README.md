@@ -10,7 +10,7 @@
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4)
 ![Linux](https://img.shields.io/badge/Linux-bêta-FCC624?logo=linux&logoColor=black)
 ![Licence](https://img.shields.io/badge/licence-propriétaire-red)
-[![Site officiel](https://img.shields.io/badge/site-corp.akra13.fr-6e40c9)](https://corp.akra13.fr/softs/Arklun/fr/)
+[![Site officiel](https://img.shields.io/badge/site-corp.akra13.fr-6e40c9)](https://corp.akra13.fr/produits/arklun/)
 
 [**Télécharger**](#-téléchargement) · [Fonctionnalités](#-fonctionnalités) · [Windows et Linux](#-windows-et-linux-en-un-coup-dœil) · [Aide Linux](#-installer-sous-linux)
 
@@ -139,7 +139,7 @@ rm ~/.local/bin/Arklun.AppImage ~/.local/share/applications/arklun.desktop ~/.lo
 
 <div align="center">
 
-Page officielle : **[Arklun pour Windows](https://corp.akra13.fr/softs/Arklun/fr/)** · **[Arklun pour Linux](https://corp.akra13.fr/softs/ArklunLinux/fr/)**
+Page officielle : **[Arklun pour Windows](https://corp.akra13.fr/produits/arklun/)** · **[Arklun pour Linux](https://corp.akra13.fr/produits/arklun/)**
 
 </div>
 
