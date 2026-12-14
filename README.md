@@ -22,6 +22,8 @@
 
 <div align="center">
 <img src="https://corp.akra13.fr/Softwares%20Images/ArklunScreen.png" width="820" alt="L'accueil d'Arklun : le jeu sélectionné en grand et le carrousel de jaquettes" />
+<br><br>
+<img src="https://corp.akra13.fr/Softwares%20Images/ArklunCloud.png" width="820" alt="L'onglet Cloud Xbox d'Arklun : les jeux Xbox Cloud Gaming jouables en streaming et le temps restant" />
 </div>
 
 ## 📥 Téléchargement
@@ -51,6 +53,8 @@ x86_64, ou <a href="#-installer-sous-linux">en une commande</a>
 
 **Arklun** rassemble tous les jeux installés sur votre PC : ceux de vos launchers et vos ROM sur **plus de 100 émulateurs**. Vous n'avez rien à configurer : il trouve vos jeux, ajoute les jaquettes et compte votre temps de jeu.
 
+Il lance aussi en streaming les jeux **Xbox Cloud Gaming** de votre compte : cherchez dans tout le catalogue, cliquez, jouez, sans rien télécharger. Votre temps de jeu cloud restant s'affiche en direct, même pendant la partie.
+
 Un jeu ou un émulateur installé plus tard apparaît tout seul. Arklun ne fournit aucun jeu ni aucune ROM.
 
 ## 🚀 Fonctionnalités
@@ -58,6 +62,7 @@ Un jeu ou un émulateur installé plus tard apparaît tout seul. Arklun ne fourn
 | | |
 |---|---|
 | 🎮 **Vos launchers** | Tous vos jeux réunis, lancés en un clic depuis la même bibliothèque. |
+| ☁️ **Cloud Xbox** | Vos jeux Xbox Cloud Gaming en streaming, recherche dans tout le catalogue et temps restant en direct. |
 | 🕹️ **Émulateurs** | Dolphin, Ryujinx, PCSX2, Cemu, RPCS3, RetroArch et bien d'autres, sur plus de 170 systèmes. |
 | ⏱️ **Temps de jeu** | Par jeu, par compte, par jour et par heure, avec reprise de l'historique quand il existe. |
 | 🏆 **Succès** | Steam, Xbox, Epic et GOG : progression détaillée et annonce animée à chaque déblocage. |
@@ -75,6 +80,7 @@ Un jeu ou un émulateur installé plus tard apparaît tout seul. Arklun ne fourn
 | **Steam** | ✅ | ✅ |
 | **Epic Games, GOG, Amazon Games** | ✅ | ✅ avec Heroic |
 | **Xbox / Microsoft Store, Ubisoft, EA, Battle.net, Riot, Rockstar** | ✅ | ❌ |
+| **Xbox Cloud Gaming** | ✅ | ✅ avec Chrome, Edge ou Brave |
 | **Lutris, Prism Launcher** | ❌ | ✅ |
 | **Émulateurs** | ✅ | ✅ |
 | **Protection des jeux cachés** | Windows Hello | Mot de passe du système |
