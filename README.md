@@ -21,8 +21,6 @@
 ## 📸 Aperçu
 
 <div align="center">
-<img src="https://corp.akra13.fr/Softwares%20Images/ArklunScreen.png" width="820" alt="L'accueil d'Arklun : le jeu sélectionné en grand et le carrousel de jaquettes" />
-<br><br>
 <img src="https://corp.akra13.fr/Softwares%20Images/ArklunCloud.png" width="820" alt="L'onglet Cloud Xbox d'Arklun : les jeux Xbox Cloud Gaming jouables en streaming et le temps restant" />
 </div>
 
